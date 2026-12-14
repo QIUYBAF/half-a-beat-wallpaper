@@ -1,6 +1,8 @@
 # 一拍之差 · Half a Beat
 
-**[下载 Wallpaper Engine 壁纸包](https://github.com/QIUYBAF/half-a-beat-wallpaper/releases/latest)**　·　Windows / 3840 × 2160 / 60 fps / 24 秒循环
+**[下载完整壁纸包 · ZIP](https://github.com/QIUYBAF/half-a-beat-wallpaper/releases/download/v4/Half_A_Beat_WE_V4.zip)**　·　[发布页与 SHA-256](https://github.com/QIUYBAF/half-a-beat-wallpaper/releases/tag/v4)
+
+**Windows / 3840 × 2160 / 60 fps / 24 秒循环**　·　Steam 创意工坊版已提交审核，当前请用上方安装包。
 
 在 Releases 的 **Assets** 下选 **`Half_A_Beat_WE_V4.zip`**（约 98 MB）。两个 `Source code` 压缩包只含说明和预览。需自备 [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/)。
 
